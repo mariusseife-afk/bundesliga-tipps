@@ -1,23 +1,9 @@
 {
-  "stand": "2026-11-28T17:05:34.739680+01:00",
-  "stand_text": "28.11.2026, 17:05",
+  "stand": "2026-11-28T18:30:50.071487+01:00",
+  "stand_text": "28.11.2026, 18:30",
   "telegram_bot": "paul_bundesliga_bot",
   "geplant_fuer": null,
   "spiele": [
-    {
-      "anstoss": "2026-11-28T18:30:00+01:00",
-      "anstoss_text": "Sa 28.11. 18:30",
-      "home": "Stuttgart",
-      "away": "Ein Frankfurt",
-      "tipp": "2:1",
-      "ep": 0.76,
-      "quelle": "modell+markt",
-      "hinweis": "",
-      "p_heim": 0.521,
-      "p_remis": 0.214,
-      "p_aus": 0.265,
-      "p_exakt": 0.071
-    },
     {
       "anstoss": "2026-11-29T15:30:00+01:00",
       "anstoss_text": "So 29.11. 15:30",
