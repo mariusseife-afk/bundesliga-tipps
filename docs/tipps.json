@@ -1,6 +1,6 @@
 {
-  "stand": "2026-11-28T18:30:50.071487+01:00",
-  "stand_text": "28.11.2026, 18:30",
+  "stand": "2026-11-29T14:01:11.331520+01:00",
+  "stand_text": "29.11.2026, 14:01",
   "telegram_bot": "paul_bundesliga_bot",
   "geplant_fuer": null,
   "spiele": [
@@ -10,13 +10,13 @@
       "home": "Freiburg",
       "away": "RB Leipzig",
       "tipp": "1:2",
-      "ep": 0.681,
+      "ep": 0.635,
       "quelle": "modell+markt",
       "hinweis": "",
-      "p_heim": 0.352,
-      "p_remis": 0.249,
-      "p_aus": 0.4,
-      "p_exakt": 0.083
+      "p_heim": 0.371,
+      "p_remis": 0.256,
+      "p_aus": 0.373,
+      "p_exakt": 0.077
     },
     {
       "anstoss": "2026-11-29T17:30:00+01:00",
@@ -24,13 +24,13 @@
       "home": "Hoffenheim",
       "away": "Augsburg",
       "tipp": "2:1",
-      "ep": 0.857,
+      "ep": 0.816,
       "quelle": "modell+markt",
       "hinweis": "",
-      "p_heim": 0.55,
-      "p_remis": 0.212,
-      "p_aus": 0.238,
-      "p_exakt": 0.088
+      "p_heim": 0.524,
+      "p_remis": 0.215,
+      "p_aus": 0.261,
+      "p_exakt": 0.084
     },
     {
       "anstoss": "2026-11-29T19:30:00+01:00",
@@ -38,13 +38,13 @@
       "home": "Dortmund",
       "away": "Leverkusen",
       "tipp": "1:0",
-      "ep": 0.707,
+      "ep": 0.712,
       "quelle": "modell+markt",
       "hinweis": "",
-      "p_heim": 0.447,
-      "p_remis": 0.241,
-      "p_aus": 0.311,
-      "p_exakt": 0.08
+      "p_heim": 0.451,
+      "p_remis": 0.244,
+      "p_aus": 0.305,
+      "p_exakt": 0.081
     }
   ]
 }
