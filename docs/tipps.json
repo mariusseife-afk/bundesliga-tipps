@@ -1,6 +1,6 @@
 {
-  "stand": "2026-11-29T17:31:01.856409+01:00",
-  "stand_text": "29.11.2026, 17:31",
+  "stand": "2026-11-29T18:01:03.721942+01:00",
+  "stand_text": "29.11.2026, 18:01",
   "telegram_bot": "paul_bundesliga_bot",
   "geplant_fuer": null,
   "spiele": [
@@ -10,13 +10,13 @@
       "home": "Dortmund",
       "away": "Leverkusen",
       "tipp": "1:0",
-      "ep": 0.707,
+      "ep": 0.724,
       "quelle": "modell+markt",
       "hinweis": "",
-      "p_heim": 0.447,
-      "p_remis": 0.241,
-      "p_aus": 0.311,
-      "p_exakt": 0.08
+      "p_heim": 0.458,
+      "p_remis": 0.242,
+      "p_aus": 0.3,
+      "p_exakt": 0.082
     }
   ]
 }
