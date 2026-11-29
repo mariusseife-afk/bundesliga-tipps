@@ -1,23 +1,9 @@
 {
-  "stand": "2026-11-29T16:05:31.843088+01:00",
-  "stand_text": "29.11.2026, 16:05",
+  "stand": "2026-11-29T17:31:01.856409+01:00",
+  "stand_text": "29.11.2026, 17:31",
   "telegram_bot": "paul_bundesliga_bot",
   "geplant_fuer": null,
   "spiele": [
-    {
-      "anstoss": "2026-11-29T17:30:00+01:00",
-      "anstoss_text": "So 29.11. 17:30",
-      "home": "Hoffenheim",
-      "away": "Augsburg",
-      "tipp": "2:1",
-      "ep": 0.857,
-      "quelle": "modell+markt",
-      "hinweis": "",
-      "p_heim": 0.55,
-      "p_remis": 0.212,
-      "p_aus": 0.238,
-      "p_exakt": 0.088
-    },
     {
       "anstoss": "2026-11-29T19:30:00+01:00",
       "anstoss_text": "So 29.11. 19:30",
