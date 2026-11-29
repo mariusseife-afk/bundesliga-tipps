@@ -1,23 +1,9 @@
 {
-  "stand": "2026-11-29T14:05:49.576397+01:00",
-  "stand_text": "29.11.2026, 14:05",
+  "stand": "2026-11-29T15:30:50.931728+01:00",
+  "stand_text": "29.11.2026, 15:30",
   "telegram_bot": "paul_bundesliga_bot",
   "geplant_fuer": null,
   "spiele": [
-    {
-      "anstoss": "2026-11-29T15:30:00+01:00",
-      "anstoss_text": "So 29.11. 15:30",
-      "home": "Freiburg",
-      "away": "RB Leipzig",
-      "tipp": "1:2",
-      "ep": 0.681,
-      "quelle": "modell+markt",
-      "hinweis": "",
-      "p_heim": 0.352,
-      "p_remis": 0.249,
-      "p_aus": 0.4,
-      "p_exakt": 0.083
-    },
     {
       "anstoss": "2026-11-29T17:30:00+01:00",
       "anstoss_text": "So 29.11. 17:30",
