@@ -23,7 +23,17 @@
     "2026-11-20": true,
     "2026-11-21": true,
     "2026-11-22": true,
-    "2026-11-27": true
+    "2026-11-27": true,
+    "2026-12-04": true,
+    "2026-12-04|Bayern Munich|Paderborn": true,
+    "2026-12-05|Augsburg|FC Koln": true,
+    "2026-12-05|Freiburg|Hoffenheim": true,
+    "2026-12-05|Leverkusen|M'gladbach": true,
+    "2026-12-05|RB Leipzig|Mainz": true,
+    "2026-12-05|Union Berlin|Hamburg": true,
+    "2026-12-05|Ein Frankfurt|Werder Bremen": true,
+    "2026-12-06|Schalke 04|Dortmund": true,
+    "2026-12-06|Elversberg|Stuttgart": true
   },
   "telegram_offset": 276378794
 }
