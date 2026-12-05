@@ -17,7 +17,12 @@
     "2026-11-29|Freiburg|RB Leipzig": true,
     "2026-11-29|Hoffenheim|Augsburg": true,
     "2026-11-29|Dortmund|Leverkusen": true,
-    "2026-12-04|Bayern Munich|Paderborn": true
+    "2026-12-04|Bayern Munich|Paderborn": true,
+    "2026-12-05|Augsburg|FC Koln": true,
+    "2026-12-05|Freiburg|Hoffenheim": true,
+    "2026-12-05|Leverkusen|M'gladbach": true,
+    "2026-12-05|RB Leipzig|Mainz": true,
+    "2026-12-05|Union Berlin|Hamburg": true
   },
   "frueh_gesendet": {
     "2026-11-21": true,
