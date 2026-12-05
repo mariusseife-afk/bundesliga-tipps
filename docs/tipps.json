@@ -1,23 +1,9 @@
 {
-  "stand": "2026-12-05T17:05:38.355780+01:00",
-  "stand_text": "05.12.2026, 17:05",
+  "stand": "2026-12-05T18:31:10.860180+01:00",
+  "stand_text": "05.12.2026, 18:31",
   "telegram_bot": "paul_bundesliga_bot",
   "geplant_fuer": null,
   "spiele": [
-    {
-      "anstoss": "2026-12-05T18:30:00+01:00",
-      "anstoss_text": "Sa 05.12. 18:30",
-      "home": "Ein Frankfurt",
-      "away": "Werder Bremen",
-      "tipp": "2:1",
-      "ep": 0.742,
-      "quelle": "modell+markt",
-      "hinweis": "",
-      "p_heim": 0.459,
-      "p_remis": 0.242,
-      "p_aus": 0.3,
-      "p_exakt": 0.086
-    },
     {
       "anstoss": "2026-12-06T15:30:00+01:00",
       "anstoss_text": "So 06.12. 15:30",
