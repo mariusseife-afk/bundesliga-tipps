@@ -1,6 +1,6 @@
 {
-  "stand": "2026-12-06T15:31:03.612737+01:00",
-  "stand_text": "06.12.2026, 15:31",
+  "stand": "2026-12-06T16:00:57.424029+01:00",
+  "stand_text": "06.12.2026, 16:00",
   "telegram_bot": "paul_bundesliga_bot",
   "geplant_fuer": null,
   "spiele": [
@@ -10,13 +10,13 @@
       "home": "Elversberg",
       "away": "Stuttgart",
       "tipp": "1:2",
-      "ep": 0.822,
+      "ep": 0.773,
       "quelle": "modell+markt",
       "hinweis": "",
-      "p_heim": 0.268,
-      "p_remis": 0.223,
-      "p_aus": 0.509,
-      "p_exakt": 0.095
+      "p_heim": 0.287,
+      "p_remis": 0.234,
+      "p_aus": 0.479,
+      "p_exakt": 0.089
     }
   ]
 }
