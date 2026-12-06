@@ -1,7 +1,5 @@
 {
   "gesendet": {
-    "2026-11-22|Augsburg|Mainz": true,
-    "2026-11-22|Werder Bremen|Hamburg": true,
     "2026-11-27|Werder Bremen|M'gladbach": true,
     "2026-11-28|FC Koln|Elversberg": true,
     "2026-11-28|Hamburg|Bayern Munich": true,
@@ -22,7 +20,6 @@
     "2026-12-06|Elversberg|Stuttgart": true
   },
   "frueh_gesendet": {
-    "2026-11-22": true,
     "2026-11-27": true,
     "2026-12-04": true,
     "2026-12-04|Bayern Munich|Paderborn": true,
