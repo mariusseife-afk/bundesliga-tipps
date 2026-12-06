@@ -1,6 +1,6 @@
 {
-  "stand": "2026-12-05T18:31:10.860180+01:00",
-  "stand_text": "05.12.2026, 18:31",
+  "stand": "2026-12-06T14:01:00.377988+01:00",
+  "stand_text": "06.12.2026, 14:01",
   "telegram_bot": "paul_bundesliga_bot",
   "geplant_fuer": null,
   "spiele": [
@@ -10,13 +10,13 @@
       "home": "Schalke 04",
       "away": "Dortmund",
       "tipp": "0:1",
-      "ep": 1.043,
+      "ep": 1.036,
       "quelle": "modell+markt",
       "hinweis": "",
-      "p_heim": 0.195,
-      "p_remis": 0.223,
-      "p_aus": 0.582,
-      "p_exakt": 0.201
+      "p_heim": 0.192,
+      "p_remis": 0.231,
+      "p_aus": 0.578,
+      "p_exakt": 0.199
     },
     {
       "anstoss": "2026-12-06T17:30:00+01:00",
@@ -24,13 +24,13 @@
       "home": "Elversberg",
       "away": "Stuttgart",
       "tipp": "1:2",
-      "ep": 0.822,
+      "ep": 0.764,
       "quelle": "modell+markt",
       "hinweis": "",
-      "p_heim": 0.268,
-      "p_remis": 0.223,
-      "p_aus": 0.509,
-      "p_exakt": 0.095
+      "p_heim": 0.292,
+      "p_remis": 0.234,
+      "p_aus": 0.474,
+      "p_exakt": 0.088
     }
   ]
 }
