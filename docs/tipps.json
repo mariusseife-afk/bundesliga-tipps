@@ -1,23 +1,9 @@
 {
-  "stand": "2026-12-06T14:05:32.295035+01:00",
-  "stand_text": "06.12.2026, 14:05",
+  "stand": "2026-12-06T15:31:03.612737+01:00",
+  "stand_text": "06.12.2026, 15:31",
   "telegram_bot": "paul_bundesliga_bot",
   "geplant_fuer": null,
   "spiele": [
-    {
-      "anstoss": "2026-12-06T15:30:00+01:00",
-      "anstoss_text": "So 06.12. 15:30",
-      "home": "Schalke 04",
-      "away": "Dortmund",
-      "tipp": "0:1",
-      "ep": 1.043,
-      "quelle": "modell+markt",
-      "hinweis": "",
-      "p_heim": 0.195,
-      "p_remis": 0.223,
-      "p_aus": 0.582,
-      "p_exakt": 0.201
-    },
     {
       "anstoss": "2026-12-06T17:30:00+01:00",
       "anstoss_text": "So 06.12. 17:30",
