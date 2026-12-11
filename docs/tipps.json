@@ -1,6 +1,6 @@
 {
-  "stand": "2026-12-11T14:10:44.498664+01:00",
-  "stand_text": "11.12.2026, 14:10",
+  "stand": "2026-12-11T14:15:37.183946+01:00",
+  "stand_text": "11.12.2026, 14:15",
   "telegram_bot": "paul_bundesliga_bot",
   "geplant_fuer": null,
   "spiele": [
@@ -10,13 +10,13 @@
       "home": "Hamburg",
       "away": "Schalke 04",
       "tipp": "1:0",
-      "ep": 0.779,
+      "ep": 0.775,
       "quelle": "modell+markt",
       "hinweis": "",
-      "p_heim": 0.424,
+      "p_heim": 0.422,
       "p_remis": 0.269,
-      "p_aus": 0.307,
-      "p_exakt": 0.151
+      "p_aus": 0.309,
+      "p_exakt": 0.15
     },
     {
       "anstoss": "2026-12-12T15:30:00+01:00",
@@ -24,13 +24,13 @@
       "home": "Dortmund",
       "away": "Augsburg",
       "tipp": "1:0",
-      "ep": 0.966,
+      "ep": 0.956,
       "quelle": "modell+markt",
       "hinweis": "",
-      "p_heim": 0.62,
+      "p_heim": 0.614,
       "p_remis": 0.2,
-      "p_aus": 0.18,
-      "p_exakt": 0.108
+      "p_aus": 0.186,
+      "p_exakt": 0.107
     },
     {
       "anstoss": "2026-12-12T15:30:00+01:00",
@@ -38,27 +38,27 @@
       "home": "FC Koln",
       "away": "RB Leipzig",
       "tipp": "1:2",
-      "ep": 0.83,
+      "ep": 0.822,
       "quelle": "modell+markt",
       "hinweis": "",
-      "p_heim": 0.262,
-      "p_remis": 0.23,
-      "p_aus": 0.508,
-      "p_exakt": 0.098
+      "p_heim": 0.265,
+      "p_remis": 0.232,
+      "p_aus": 0.504,
+      "p_exakt": 0.097
     },
     {
       "anstoss": "2026-12-12T15:30:00+01:00",
       "anstoss_text": "Sa 12.12. 15:30",
       "home": "Paderborn",
       "away": "Elversberg",
-      "tipp": "2:1",
-      "ep": 0.622,
+      "tipp": "1:2",
+      "ep": 0.618,
       "quelle": "modell+markt",
       "hinweis": "",
-      "p_heim": 0.414,
-      "p_remis": 0.252,
-      "p_aus": 0.334,
-      "p_exakt": 0.063
+      "p_heim": 0.41,
+      "p_remis": 0.254,
+      "p_aus": 0.336,
+      "p_exakt": 0.085
     },
     {
       "anstoss": "2026-12-12T15:30:00+01:00",
@@ -66,13 +66,13 @@
       "home": "Stuttgart",
       "away": "Union Berlin",
       "tipp": "2:0",
-      "ep": 0.972,
+      "ep": 0.96,
       "quelle": "modell+markt",
       "hinweis": "",
-      "p_heim": 0.687,
-      "p_remis": 0.176,
-      "p_aus": 0.137,
-      "p_exakt": 0.093
+      "p_heim": 0.678,
+      "p_remis": 0.18,
+      "p_aus": 0.142,
+      "p_exakt": 0.092
     },
     {
       "anstoss": "2026-12-12T18:30:00+01:00",
@@ -80,12 +80,12 @@
       "home": "M'gladbach",
       "away": "Ein Frankfurt",
       "tipp": "1:2",
-      "ep": 0.735,
+      "ep": 0.73,
       "quelle": "modell+markt",
       "hinweis": "",
-      "p_heim": 0.324,
+      "p_heim": 0.326,
       "p_remis": 0.244,
-      "p_aus": 0.433,
+      "p_aus": 0.43,
       "p_exakt": 0.091
     },
     {
@@ -94,12 +94,12 @@
       "home": "Mainz",
       "away": "Freiburg",
       "tipp": "2:1",
-      "ep": 0.681,
+      "ep": 0.682,
       "quelle": "modell+markt",
       "hinweis": "",
       "p_heim": 0.398,
-      "p_remis": 0.265,
-      "p_aus": 0.337,
+      "p_remis": 0.269,
+      "p_aus": 0.333,
       "p_exakt": 0.086
     },
     {
@@ -108,13 +108,13 @@
       "home": "Hoffenheim",
       "away": "Bayern Munich",
       "tipp": "1:2",
-      "ep": 0.749,
+      "ep": 0.768,
       "quelle": "modell+markt",
       "hinweis": "",
-      "p_heim": 0.254,
-      "p_remis": 0.222,
-      "p_aus": 0.524,
-      "p_exakt": 0.068
+      "p_heim": 0.244,
+      "p_remis": 0.219,
+      "p_aus": 0.537,
+      "p_exakt": 0.07
     },
     {
       "anstoss": "2026-12-13T19:30:00+01:00",
@@ -122,11 +122,11 @@
       "home": "Werder Bremen",
       "away": "Leverkusen",
       "tipp": "1:2",
-      "ep": 0.851,
+      "ep": 0.85,
       "quelle": "modell+markt",
       "hinweis": "",
-      "p_heim": 0.256,
-      "p_remis": 0.229,
+      "p_heim": 0.26,
+      "p_remis": 0.225,
       "p_aus": 0.515,
       "p_exakt": 0.101
     }
