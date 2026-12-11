@@ -1,6 +1,6 @@
 {
-  "stand": "2026-12-11T19:01:01.875098+01:00",
-  "stand_text": "11.12.2026, 19:01",
+  "stand": "2026-12-11T19:05:40.618806+01:00",
+  "stand_text": "11.12.2026, 19:05",
   "telegram_bot": "paul_bundesliga_bot",
   "geplant_fuer": null,
   "spiele": [
@@ -10,13 +10,13 @@
       "home": "Hamburg",
       "away": "Schalke 04",
       "tipp": "1:0",
-      "ep": 0.795,
+      "ep": 0.775,
       "quelle": "modell+markt",
       "hinweis": "",
-      "p_heim": 0.433,
-      "p_remis": 0.267,
-      "p_aus": 0.3,
-      "p_exakt": 0.154
+      "p_heim": 0.422,
+      "p_remis": 0.269,
+      "p_aus": 0.309,
+      "p_exakt": 0.15
     },
     {
       "anstoss": "2026-12-12T15:30:00+01:00",
@@ -24,13 +24,13 @@
       "home": "Dortmund",
       "away": "Augsburg",
       "tipp": "1:0",
-      "ep": 0.965,
+      "ep": 0.956,
       "quelle": "modell+markt",
       "hinweis": "",
-      "p_heim": 0.619,
+      "p_heim": 0.614,
       "p_remis": 0.2,
-      "p_aus": 0.181,
-      "p_exakt": 0.108
+      "p_aus": 0.186,
+      "p_exakt": 0.107
     },
     {
       "anstoss": "2026-12-12T15:30:00+01:00",
@@ -38,13 +38,13 @@
       "home": "FC Koln",
       "away": "RB Leipzig",
       "tipp": "1:2",
-      "ep": 0.837,
+      "ep": 0.822,
       "quelle": "modell+markt",
       "hinweis": "",
-      "p_heim": 0.257,
-      "p_remis": 0.23,
-      "p_aus": 0.513,
-      "p_exakt": 0.098
+      "p_heim": 0.265,
+      "p_remis": 0.232,
+      "p_aus": 0.504,
+      "p_exakt": 0.097
     },
     {
       "anstoss": "2026-12-12T15:30:00+01:00",
@@ -52,13 +52,13 @@
       "home": "Paderborn",
       "away": "Elversberg",
       "tipp": "1:2",
-      "ep": 0.625,
+      "ep": 0.618,
       "quelle": "modell+markt",
       "hinweis": "",
-      "p_heim": 0.407,
-      "p_remis": 0.252,
-      "p_aus": 0.341,
-      "p_exakt": 0.086
+      "p_heim": 0.41,
+      "p_remis": 0.254,
+      "p_aus": 0.336,
+      "p_exakt": 0.085
     },
     {
       "anstoss": "2026-12-12T15:30:00+01:00",
@@ -66,13 +66,13 @@
       "home": "Stuttgart",
       "away": "Union Berlin",
       "tipp": "2:0",
-      "ep": 0.967,
+      "ep": 0.96,
       "quelle": "modell+markt",
       "hinweis": "",
-      "p_heim": 0.683,
-      "p_remis": 0.177,
-      "p_aus": 0.14,
-      "p_exakt": 0.093
+      "p_heim": 0.678,
+      "p_remis": 0.18,
+      "p_aus": 0.142,
+      "p_exakt": 0.092
     },
     {
       "anstoss": "2026-12-12T18:30:00+01:00",
@@ -80,12 +80,12 @@
       "home": "M'gladbach",
       "away": "Ein Frankfurt",
       "tipp": "1:2",
-      "ep": 0.734,
+      "ep": 0.73,
       "quelle": "modell+markt",
       "hinweis": "",
-      "p_heim": 0.322,
-      "p_remis": 0.245,
-      "p_aus": 0.433,
+      "p_heim": 0.326,
+      "p_remis": 0.244,
+      "p_aus": 0.43,
       "p_exakt": 0.091
     },
     {
@@ -94,13 +94,13 @@
       "home": "Mainz",
       "away": "Freiburg",
       "tipp": "2:1",
-      "ep": 0.678,
+      "ep": 0.682,
       "quelle": "modell+markt",
       "hinweis": "",
-      "p_heim": 0.396,
-      "p_remis": 0.266,
-      "p_aus": 0.338,
-      "p_exakt": 0.085
+      "p_heim": 0.398,
+      "p_remis": 0.269,
+      "p_aus": 0.333,
+      "p_exakt": 0.086
     },
     {
       "anstoss": "2026-12-13T17:30:00+01:00",
@@ -108,13 +108,13 @@
       "home": "Hoffenheim",
       "away": "Bayern Munich",
       "tipp": "1:2",
-      "ep": 0.752,
+      "ep": 0.768,
       "quelle": "modell+markt",
       "hinweis": "",
-      "p_heim": 0.252,
-      "p_remis": 0.222,
-      "p_aus": 0.526,
-      "p_exakt": 0.068
+      "p_heim": 0.244,
+      "p_remis": 0.219,
+      "p_aus": 0.537,
+      "p_exakt": 0.07
     },
     {
       "anstoss": "2026-12-13T19:30:00+01:00",
@@ -122,11 +122,11 @@
       "home": "Werder Bremen",
       "away": "Leverkusen",
       "tipp": "1:2",
-      "ep": 0.851,
+      "ep": 0.85,
       "quelle": "modell+markt",
       "hinweis": "",
-      "p_heim": 0.256,
-      "p_remis": 0.229,
+      "p_heim": 0.26,
+      "p_remis": 0.225,
       "p_aus": 0.515,
       "p_exakt": 0.101
     }
