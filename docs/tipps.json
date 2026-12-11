@@ -1,23 +1,9 @@
 {
-  "stand": "2026-12-11T19:05:40.618806+01:00",
-  "stand_text": "11.12.2026, 19:05",
+  "stand": "2026-12-11T20:30:58.464516+01:00",
+  "stand_text": "11.12.2026, 20:30",
   "telegram_bot": "paul_bundesliga_bot",
   "geplant_fuer": null,
   "spiele": [
-    {
-      "anstoss": "2026-12-11T20:30:00+01:00",
-      "anstoss_text": "Fr 11.12. 20:30",
-      "home": "Hamburg",
-      "away": "Schalke 04",
-      "tipp": "1:0",
-      "ep": 0.775,
-      "quelle": "modell+markt",
-      "hinweis": "",
-      "p_heim": 0.422,
-      "p_remis": 0.269,
-      "p_aus": 0.309,
-      "p_exakt": 0.15
-    },
     {
       "anstoss": "2026-12-12T15:30:00+01:00",
       "anstoss_text": "Sa 12.12. 15:30",
