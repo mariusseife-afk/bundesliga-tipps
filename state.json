@@ -17,7 +17,11 @@
     "2026-12-05|Ein Frankfurt|Werder Bremen": true,
     "2026-12-06|Schalke 04|Dortmund": true,
     "2026-12-06|Elversberg|Stuttgart": true,
-    "2026-12-11|Hamburg|Schalke 04": true
+    "2026-12-11|Hamburg|Schalke 04": true,
+    "2026-12-12|Dortmund|Augsburg": true,
+    "2026-12-12|FC Koln|RB Leipzig": true,
+    "2026-12-12|Paderborn|Elversberg": true,
+    "2026-12-12|Stuttgart|Union Berlin": true
   },
   "frueh_gesendet": {
     "2026-12-04": true,
