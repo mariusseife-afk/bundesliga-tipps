@@ -1,23 +1,9 @@
 {
-  "stand": "2026-12-12T17:05:40.306741+01:00",
-  "stand_text": "12.12.2026, 17:05",
+  "stand": "2026-12-12T18:30:54.071089+01:00",
+  "stand_text": "12.12.2026, 18:30",
   "telegram_bot": "paul_bundesliga_bot",
   "geplant_fuer": null,
   "spiele": [
-    {
-      "anstoss": "2026-12-12T18:30:00+01:00",
-      "anstoss_text": "Sa 12.12. 18:30",
-      "home": "M'gladbach",
-      "away": "Ein Frankfurt",
-      "tipp": "1:2",
-      "ep": 0.73,
-      "quelle": "modell+markt",
-      "hinweis": "",
-      "p_heim": 0.326,
-      "p_remis": 0.244,
-      "p_aus": 0.43,
-      "p_exakt": 0.091
-    },
     {
       "anstoss": "2026-12-13T15:30:00+01:00",
       "anstoss_text": "So 13.12. 15:30",
