@@ -1,6 +1,6 @@
 {
-  "stand": "2026-12-13T14:01:06.860656+01:00",
-  "stand_text": "13.12.2026, 14:01",
+  "stand": "2026-12-13T14:05:32.567258+01:00",
+  "stand_text": "13.12.2026, 14:05",
   "telegram_bot": "paul_bundesliga_bot",
   "geplant_fuer": null,
   "spiele": [
@@ -9,14 +9,14 @@
       "anstoss_text": "So 13.12. 15:30",
       "home": "Mainz",
       "away": "Freiburg",
-      "tipp": "1:1",
-      "ep": 0.689,
+      "tipp": "2:1",
+      "ep": 0.682,
       "quelle": "modell+markt",
       "hinweis": "",
-      "p_heim": 0.379,
-      "p_remis": 0.28,
-      "p_aus": 0.341,
-      "p_exakt": 0.128
+      "p_heim": 0.398,
+      "p_remis": 0.269,
+      "p_aus": 0.333,
+      "p_exakt": 0.086
     },
     {
       "anstoss": "2026-12-13T17:30:00+01:00",
@@ -24,13 +24,13 @@
       "home": "Hoffenheim",
       "away": "Bayern Munich",
       "tipp": "1:2",
-      "ep": 0.71,
+      "ep": 0.768,
       "quelle": "modell+markt",
       "hinweis": "",
-      "p_heim": 0.281,
-      "p_remis": 0.222,
-      "p_aus": 0.497,
-      "p_exakt": 0.065
+      "p_heim": 0.244,
+      "p_remis": 0.219,
+      "p_aus": 0.537,
+      "p_exakt": 0.07
     },
     {
       "anstoss": "2026-12-13T19:30:00+01:00",
@@ -38,13 +38,13 @@
       "home": "Werder Bremen",
       "away": "Leverkusen",
       "tipp": "1:2",
-      "ep": 0.839,
+      "ep": 0.85,
       "quelle": "modell+markt",
       "hinweis": "",
-      "p_heim": 0.259,
-      "p_remis": 0.232,
-      "p_aus": 0.508,
-      "p_exakt": 0.099
+      "p_heim": 0.26,
+      "p_remis": 0.225,
+      "p_aus": 0.515,
+      "p_exakt": 0.101
     }
   ]
 }
