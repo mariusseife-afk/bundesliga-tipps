@@ -1,6 +1,6 @@
 {
-  "stand": "2026-12-13T16:00:58.257471+01:00",
-  "stand_text": "13.12.2026, 16:00",
+  "stand": "2026-12-13T16:05:35.855467+01:00",
+  "stand_text": "13.12.2026, 16:05",
   "telegram_bot": "paul_bundesliga_bot",
   "geplant_fuer": null,
   "spiele": [
@@ -10,13 +10,13 @@
       "home": "Hoffenheim",
       "away": "Bayern Munich",
       "tipp": "1:2",
-      "ep": 0.709,
+      "ep": 0.768,
       "quelle": "modell+markt",
       "hinweis": "",
-      "p_heim": 0.278,
-      "p_remis": 0.226,
-      "p_aus": 0.496,
-      "p_exakt": 0.065
+      "p_heim": 0.244,
+      "p_remis": 0.219,
+      "p_aus": 0.537,
+      "p_exakt": 0.07
     },
     {
       "anstoss": "2026-12-13T19:30:00+01:00",
@@ -24,13 +24,13 @@
       "home": "Werder Bremen",
       "away": "Leverkusen",
       "tipp": "1:2",
-      "ep": 0.835,
+      "ep": 0.85,
       "quelle": "modell+markt",
       "hinweis": "",
       "p_heim": 0.26,
-      "p_remis": 0.234,
-      "p_aus": 0.506,
-      "p_exakt": 0.099
+      "p_remis": 0.225,
+      "p_aus": 0.515,
+      "p_exakt": 0.101
     }
   ]
 }
