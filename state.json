@@ -1,6 +1,5 @@
 {
   "gesendet": {
-    "2026-12-04|Bayern Munich|Paderborn": true,
     "2026-12-05|Augsburg|FC Koln": true,
     "2026-12-05|Freiburg|Hoffenheim": true,
     "2026-12-05|Leverkusen|M'gladbach": true,
@@ -21,8 +20,6 @@
     "2026-12-18|Bayern Munich|Werder Bremen": true
   },
   "frueh_gesendet": {
-    "2026-12-04": true,
-    "2026-12-04|Bayern Munich|Paderborn": true,
     "2026-12-05|Augsburg|FC Koln": true,
     "2026-12-05|Freiburg|Hoffenheim": true,
     "2026-12-05|Leverkusen|M'gladbach": true,
