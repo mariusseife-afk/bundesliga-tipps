@@ -1,23 +1,9 @@
 {
-  "stand": "2026-12-19T17:05:33.599496+01:00",
-  "stand_text": "19.12.2026, 17:05",
+  "stand": "2026-12-19T18:30:55.703936+01:00",
+  "stand_text": "19.12.2026, 18:30",
   "telegram_bot": "paul_bundesliga_bot",
   "geplant_fuer": null,
   "spiele": [
-    {
-      "anstoss": "2026-12-19T18:30:00+01:00",
-      "anstoss_text": "Sa 19.12. 18:30",
-      "home": "RB Leipzig",
-      "away": "Dortmund",
-      "tipp": "2:1",
-      "ep": 0.817,
-      "quelle": "modell+markt",
-      "hinweis": "",
-      "p_heim": 0.474,
-      "p_remis": 0.228,
-      "p_aus": 0.298,
-      "p_exakt": 0.105
-    },
     {
       "anstoss": "2026-12-20T15:30:00+01:00",
       "anstoss_text": "So 20.12. 15:30",
