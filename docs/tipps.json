@@ -1,23 +1,9 @@
 {
-  "stand": "2026-12-20T16:05:42.312306+01:00",
-  "stand_text": "20.12.2026, 16:05",
+  "stand": "2026-12-20T17:30:55.333116+01:00",
+  "stand_text": "20.12.2026, 17:30",
   "telegram_bot": "paul_bundesliga_bot",
   "geplant_fuer": null,
   "spiele": [
-    {
-      "anstoss": "2026-12-20T17:30:00+01:00",
-      "anstoss_text": "So 20.12. 17:30",
-      "home": "Union Berlin",
-      "away": "Hoffenheim",
-      "tipp": "1:2",
-      "ep": 0.885,
-      "quelle": "modell+markt",
-      "hinweis": "",
-      "p_heim": 0.247,
-      "p_remis": 0.223,
-      "p_aus": 0.53,
-      "p_exakt": 0.106
-    },
     {
       "anstoss": "2026-12-20T19:30:00+01:00",
       "anstoss_text": "So 20.12. 19:30",
