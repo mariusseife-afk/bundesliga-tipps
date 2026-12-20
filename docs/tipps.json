@@ -1,6 +1,6 @@
 {
-  "stand": "2026-12-20T17:30:55.333116+01:00",
-  "stand_text": "20.12.2026, 17:30",
+  "stand": "2026-12-20T18:01:01.101055+01:00",
+  "stand_text": "20.12.2026, 18:01",
   "telegram_bot": "paul_bundesliga_bot",
   "geplant_fuer": null,
   "spiele": [
@@ -10,13 +10,13 @@
       "home": "Schalke 04",
       "away": "M'gladbach",
       "tipp": "1:0",
-      "ep": 0.853,
+      "ep": 0.778,
       "quelle": "modell+markt",
       "hinweis": "",
-      "p_heim": 0.442,
-      "p_remis": 0.252,
-      "p_aus": 0.306,
-      "p_exakt": 0.145
+      "p_heim": 0.403,
+      "p_remis": 0.264,
+      "p_aus": 0.333,
+      "p_exakt": 0.132
     }
   ]
 }
