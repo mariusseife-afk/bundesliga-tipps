@@ -1,6 +1,6 @@
 {
-  "stand": "2026-12-20T14:01:00.820220+01:00",
-  "stand_text": "20.12.2026, 14:01",
+  "stand": "2026-12-20T14:05:58.541050+01:00",
+  "stand_text": "20.12.2026, 14:05",
   "telegram_bot": "paul_bundesliga_bot",
   "geplant_fuer": null,
   "spiele": [
@@ -10,13 +10,13 @@
       "home": "Freiburg",
       "away": "Stuttgart",
       "tipp": "2:1",
-      "ep": 0.725,
+      "ep": 0.766,
       "quelle": "modell+markt",
       "hinweis": "",
-      "p_heim": 0.466,
-      "p_remis": 0.26,
-      "p_aus": 0.273,
-      "p_exakt": 0.079
+      "p_heim": 0.493,
+      "p_remis": 0.246,
+      "p_aus": 0.262,
+      "p_exakt": 0.083
     },
     {
       "anstoss": "2026-12-20T17:30:00+01:00",
@@ -24,13 +24,13 @@
       "home": "Union Berlin",
       "away": "Hoffenheim",
       "tipp": "1:2",
-      "ep": 0.894,
+      "ep": 0.885,
       "quelle": "modell+markt",
       "hinweis": "",
-      "p_heim": 0.24,
-      "p_remis": 0.225,
-      "p_aus": 0.535,
-      "p_exakt": 0.107
+      "p_heim": 0.247,
+      "p_remis": 0.223,
+      "p_aus": 0.53,
+      "p_exakt": 0.106
     },
     {
       "anstoss": "2026-12-20T19:30:00+01:00",
@@ -38,13 +38,13 @@
       "home": "Schalke 04",
       "away": "M'gladbach",
       "tipp": "1:0",
-      "ep": 0.786,
+      "ep": 0.853,
       "quelle": "modell+markt",
       "hinweis": "",
-      "p_heim": 0.407,
-      "p_remis": 0.261,
-      "p_aus": 0.332,
-      "p_exakt": 0.134
+      "p_heim": 0.442,
+      "p_remis": 0.252,
+      "p_aus": 0.306,
+      "p_exakt": 0.145
     }
   ]
 }
