@@ -1,23 +1,9 @@
 {
-  "stand": "2026-12-20T14:05:58.541050+01:00",
-  "stand_text": "20.12.2026, 14:05",
+  "stand": "2026-12-20T15:30:54.268882+01:00",
+  "stand_text": "20.12.2026, 15:30",
   "telegram_bot": "paul_bundesliga_bot",
   "geplant_fuer": null,
   "spiele": [
-    {
-      "anstoss": "2026-12-20T15:30:00+01:00",
-      "anstoss_text": "So 20.12. 15:30",
-      "home": "Freiburg",
-      "away": "Stuttgart",
-      "tipp": "2:1",
-      "ep": 0.766,
-      "quelle": "modell+markt",
-      "hinweis": "",
-      "p_heim": 0.493,
-      "p_remis": 0.246,
-      "p_aus": 0.262,
-      "p_exakt": 0.083
-    },
     {
       "anstoss": "2026-12-20T17:30:00+01:00",
       "anstoss_text": "So 20.12. 17:30",
