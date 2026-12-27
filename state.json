@@ -1,8 +1,5 @@
 {
   "gesendet": {
-    "2026-12-13|Mainz|Freiburg": true,
-    "2026-12-13|Hoffenheim|Bayern Munich": true,
-    "2026-12-13|Werder Bremen|Leverkusen": true,
     "2026-12-18|Bayern Munich|Werder Bremen": true,
     "2026-12-19|Augsburg|Paderborn": true,
     "2026-12-19|Elversberg|Hamburg": true,
@@ -14,9 +11,6 @@
     "2026-12-20|Schalke 04|M'gladbach": true
   },
   "frueh_gesendet": {
-    "2026-12-13|Mainz|Freiburg": true,
-    "2026-12-13|Hoffenheim|Bayern Munich": true,
-    "2026-12-13|Werder Bremen|Leverkusen": true,
     "2026-12-18": true,
     "2026-12-18|Bayern Munich|Werder Bremen": true,
     "2026-12-19|Augsburg|Paderborn": true,
